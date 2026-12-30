@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Shreyash Zatale — Computer Science &amp; Engineering</title>
+<desc id="desc">AI applications, cross-platform development and data analytics. Navy and teal geometric portfolio banner.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101e35"/><stop offset="1" stop-color="#08131f"/></linearGradient>
+<linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8ee5d5"/><stop offset="1" stop-color="#31b9c2"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#9ab5d1" stroke-opacity=".09" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+<rect x="760" width="440" height="300" rx="22" fill="url(#grid)"/>
+<path d="M60 57 H120" stroke="#76dccf" stroke-width="5" stroke-linecap="round"/>
+<text x="60" y="126" fill="#f5f8fc" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="56" letter-spacing="-1">Shreyash Zatale</text>
+<text x="60" y="177" fill="#8ee5d5" font-family="Arial,Helvetica,sans-serif" font-weight="600" font-size="26">Computer Science &amp; Engineering</text>
+<text x="60" y="226" fill="#c4d3e3" font-family="Arial,Helvetica,sans-serif" font-size="23">AI applications  ·  Cross-platform development  ·  Data analytics</text>
+<g transform="translate(910 40)">
+<rect x="0" y="0" width="220" height="220" rx="32" fill="#11243a" stroke="#3c6177" stroke-width="1.5"/>
+<circle cx="110" cy="110" r="87" fill="none" stroke="#38516a" stroke-width="1.5"/>
+<path d="M110 23a87 87 0 0 1 87 87" fill="none" stroke="#56cfc9" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M110 197a87 87 0 0 1 -87 -87" fill="none" stroke="#56cfc9" stroke-width="2.5" stroke-linecap="round"/>
+<g transform="translate(37 4) scale(.40)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M164 185 H93 C61 185 50 208 50 227 C50 249 68 260 95 260 H127 C155 260 169 275 169 295 C169 318 152 333 123 333 H50" stroke="#f5f8fc" stroke-width="29"/>
+<path d="M209 185 H315 L209 333 H323" stroke="url(#cyan)" stroke-width="29"/>
+</g>
+</g>
+</svg>
