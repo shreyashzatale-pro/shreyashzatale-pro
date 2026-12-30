@@ -26,6 +26,7 @@ I enjoy building practical software that connects AI, mobile devices and desktop
 
 ## More projects
 
+- **[Waste Segregation & Municipal Policy Assistant](https://github.com/shreyashzatale-pro/Waste-Segregation-Municipal-Policy-Assistant)** — RAG-based waste policy learning and interactive quiz using watsonx.ai and Gradio.
 - **[EdgePilot](https://github.com/shreyashzatale-pro/edgepilot)** — native macOS edge gesture and media-control utility.
 - **[AirPad](https://github.com/shreyashzatale-pro/airpad)** — phone-browser trackpad with paired local and direct IPv6 modes.
 - **[CallDock Link](https://github.com/shreyashzatale-pro/calldock-link)** — paired Android call control from macOS; SIM audio stays on the phone.
